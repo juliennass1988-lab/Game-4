@@ -1,0 +1,30 @@
+:root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #050711; color: #eef6ff; }
+* { box-sizing: border-box; }
+html, body, #app { min-height: 100%; margin: 0; overflow-x: hidden; }
+body { background: radial-gradient(circle at top, #15223a 0, #070a12 42rem); }
+button { min-height: 44px; border: 1px solid #34415d; border-radius: 14px; background: #182238; color: #eef6ff; padding: .75rem 1rem; font-weight: 800; touch-action: manipulation; box-shadow: 0 8px 20px #0004; }
+button:active { transform: translateY(1px); }
+button:disabled { opacity: .45; }
+.primary { background: linear-gradient(135deg, #28b6f6, #6df0a8); color: #06111b; border: 0; }
+.danger { border-color: #80354b; background: #341523; color: #ffb3c4; }
+.app { width: min(1120px, 100%); margin: 0 auto; padding: 12px; }
+.screen { display: grid; gap: 14px; }
+.panel { border: 1px solid #263552; border-radius: 22px; background: #0c1220d9; padding: 16px; box-shadow: 0 16px 50px #0008; }
+.hero { margin: min(7vh, 52px) auto 0; max-width: 760px; }
+h1 { margin: 0 0 .5rem; font-size: clamp(2.2rem, 12vw, 5rem); line-height: .9; letter-spacing: -.06em; }
+h2 { margin: 0 0 .6rem; }
+p, li, span, small { color: #bdd0e7; line-height: 1.45; }
+.row, .controls { display: flex; flex-wrap: wrap; gap: 10px; }
+.kits, .choices { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.kit, .choice { text-align: left; display: grid; gap: 5px; align-content: start; }
+.kit.active { outline: 2px solid #6df0a8; }
+.game-layout { display: grid; gap: 12px; }
+.play-column { display: grid; gap: 10px; justify-items: center; }
+.hud { width: min(96vw, 620px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.hud span { background: #10182a; border: 1px solid #24334e; border-radius: 12px; padding: 8px; text-align: center; font-weight: 800; color: #eff7ff; }
+#mine { width: min(96vw, 620px); aspect-ratio: 1; border: 1px solid #30415f; border-radius: 20px; background: #050711; touch-action: none; box-shadow: inset 0 0 30px #000, 0 20px 50px #0009; }
+.controls { width: min(96vw, 620px); display: grid; grid-template-columns: repeat(4, 1fr); }
+.controls .primary { grid-column: span 2; }
+.side { width: min(96vw, 620px); justify-self: center; }
+ul { padding-left: 1.2rem; }
+@media (min-width: 900px) { .app { padding: 24px; } .game-layout { grid-template-columns: minmax(560px, 680px) 1fr; align-items: start; } .side { width: auto; position: sticky; top: 20px; } .hud { grid-template-columns: repeat(6, 1fr); } .controls { grid-template-columns: repeat(4, 1fr); } }
